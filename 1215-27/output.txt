@@ -1,0 +1,36 @@
+stock1
+0    120.0
+1     80.0
+2      NaN
+3     60.0
+4     95.0
+5      NaN
+6    110.0
+dtype: float64
+
+stock2
+Apple     120.0
+Banana     80.0
+Orange      NaN
+Mango      60.0
+Grape      95.0
+Peach       NaN
+Melon     110.0
+dtype: float64
+
+stock3
+{'Apple': 120.0, 'Banana': 80.0, 'Orange': nan, 'Mango': 60.0, 'Grape': 95.0, 'Peach': nan, 'Melon': 110.0}
+
+Banana 庫存： 80.0
+
+缺失值檢查：
+Apple     False
+Banana    False
+Orange     True
+Mango     False
+Grape     False
+Peach      True
+Melon     False
+dtype: bool
+
+缺失值數量： 2
