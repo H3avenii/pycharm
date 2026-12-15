@@ -1,0 +1,21 @@
+  Product  Price  Sales
+0   Apple     30    100
+1  Banana     20    150
+2  Orange     25     80
+3   Mango     60     60
+4   Grape     45     90
+  Product  Price  Sales
+1  Banana     20    150
+2  Orange     25     80
+3   Mango     60     60
+4   Grape     45     90
+5   Guava     35     54
+       Price   Sales
+count   6.00    6.00
+mean   35.83   89.00
+std    14.63   34.61
+min    20.00   54.00
+25%    26.25   65.00
+50%    32.50   85.00
+75%    42.50   97.50
+max    60.00  150.00
