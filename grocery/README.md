@@ -15,7 +15,7 @@ python grocery_analysis.py Grocery_Inventory_and_Sales_Dataset.csv
 
 ## 輸出
 
-- 終端機印出三項分析結果
+- 終端機印出三項分析結果（執行結果已存成 [`output.txt`](output.txt)）
 - `inventory_value.csv`：每個商品的總庫存價值
 - `discounted_revenue.csv`：每個商品的原始收入與 9 折後收入
 
