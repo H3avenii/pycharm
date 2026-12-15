@@ -1,0 +1,37 @@
+讀取資料: Grocery_Inventory_and_Sales_Dataset.csv，共 990 筆
+
+=== 1. 每個商品的總庫存價值 (前 10 名) ===
+  Product_Name  Inventory_Value
+Arabica Coffee        17,236.00
+     White Tea        14,851.75
+        Banana        12,426.01
+          Tuna        10,836.00
+        Salmon         9,075.00
+    Herbal Tea         8,818.00
+     Anchovies         8,160.00
+       Halibut         7,840.00
+  Black Coffee         7,789.30
+       Haddock         7,191.00
+
+全部商品總庫存價值: $332,654.71
+
+=== 2. 最暢銷商品 ===
+Bread Flour，銷售量: 1002
+
+=== 3. 9 折後收入 (前 10 名) ===
+  Product_Name  Sales_Volume   Revenue  Discounted_Revenue
+Arabica Coffee           874 17,644.00           15,879.60
+     White Tea           637 15,965.65           14,369.09
+       Halibut           535 10,700.00            9,630.00
+        Banana           257 10,117.68            9,105.91
+    Herbal Tea           334 10,113.00            9,101.70
+  Black Coffee           662  9,978.00            8,980.20
+       Haddock           892  8,028.00            7,225.20
+  Greek Yogurt           388  7,495.48            6,745.93
+        Salmon           495  7,425.00            6,682.50
+          Tuna           412  7,416.00            6,674.40
+
+原始總收入:   $344,269.34
+9 折後總收入: $309,842.41
+
+結果已輸出: inventory_value.csv、discounted_revenue.csv
